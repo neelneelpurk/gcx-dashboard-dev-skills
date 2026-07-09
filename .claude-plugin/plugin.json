@@ -1,0 +1,13 @@
+{
+  "name": "gcx-dashboard-dev",
+  "displayName": "gcx Dashboard Dev",
+  "version": "0.1.0",
+  "description": "gcx-first Grafana dashboard development workflow: create, import, and update dashboards as code with purpose-first planning, plan approval, and screenshot-based visual verification.",
+  "author": {
+    "name": "gcx-dashboard-dev-skills contributors"
+  },
+  "homepage": "https://github.com/neelneelpurk/gcx-dashboard-dev-skills",
+  "repository": "https://github.com/neelneelpurk/gcx-dashboard-dev-skills",
+  "license": "Apache-2.0",
+  "keywords": ["gcx", "grafana", "grafana-cloud", "dashboards", "dashboards-as-code", "observability"]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "gcx-dashboard-dev-marketplace",
+  "owner": {
+    "name": "gcx-dashboard-dev-skills"
+  },
+  "description": "gcx-first dashboard development skills for Grafana: create, import, and update dashboards as code through the gcx CLI, with purpose-first planning and screenshot-verified results.",
+  "plugins": [
+    {
+      "name": "gcx-dashboard-dev",
+      "source": "./",
+      "description": "Purpose-first dashboard creation, import, and update workflows built entirely on the gcx CLI."
+    }
+  ]
+}
